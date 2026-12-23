@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="lift" color-interpolation-filters="sRGB">
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues=".21 .34 .52 .75 1"/>
+      <feFuncG type="table" tableValues=".21 .34 .52 .75 1"/>
+      <feFuncB type="table" tableValues=".21 .34 .52 .75 1"/>
+    </feComponentTransfer>
+  </filter>
+</svg>
